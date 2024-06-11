@@ -1,4 +1,6 @@
 ## What's Caching?
+![image](https://github.com/Dadarkp3/pokedex/assets/11527425/46ecca1d-bdde-4ad6-a2b4-5e462ac54030)
+
 Caching is the process of storing frequently accessed or computed data in a temporary storage area for quick retrieval. This temporary storage, known as a cache, is typically located **closer to the point of access than the original data source**, allowing for faster access times. Caching is commonly used in computing to improve system performance by reducing latency and minimizing the need to repeatedly fetch or compute data from slower or resource-intensive sources such as databases or remote servers. It plays a crucial role in enhancing the speed, efficiency, and scalability of applications, especially in scenarios where data access patterns are predictable or repetitive.
 
 ## Why to use an In-Memory Caching in a Next.js BFF:
