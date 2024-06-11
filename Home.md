@@ -16,3 +16,4 @@ Learn more about the technologies, why we use them, and the project's requiremen
 ### [Plop.js](https://github.com/Dadarkp3/pokedex/wiki/Project-Requirements)
 ### [CI/CD with Git Actions](https://github.com/Dadarkp3/pokedex/wiki/Project-Requirements)
 ### [Unit Tests with Jest and React Testing Library](https://github.com/Dadarkp3/pokedex/wiki/Project-Requirements)
+### [Lints and Code Validations](https://github.com/Dadarkp3/pokedex/wiki/Project-Requirements)
