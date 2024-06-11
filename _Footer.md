@@ -1,1 +1,1 @@
-### Created with ♥ by **Daiane Silva**
+More information Next.js please click the link to the documentation
