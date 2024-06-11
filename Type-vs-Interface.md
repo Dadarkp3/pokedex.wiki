@@ -22,5 +22,5 @@ In TypeScript, the term [type](https://www.typescriptlang.org/static/TypeScript%
 - Types defined using the type keyword are fully interoperable with interfaces in TypeScript. 
 - This means that you can freely mix and match types and interfaces within your codebase, leveraging the strengths of each as needed.
 
-##Conclusion
+## Conclusion
 TypeScript's type offers flexibility, expressiveness, composability, and extensibility, making it a preferred choice in certain scenarios, especially when dealing with complex or dynamic types. However, the decision to use type or interface ultimately depends on the specific requirements and preferences of the project and development team.
