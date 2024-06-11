@@ -14,3 +14,4 @@ Learn more about the technologies, why we use them, and the project's requiremen
 ### [Hooks](https://github.com/Dadarkp3/pokedex/wiki/Project-Requirements)
 ### [Type vs Interfaces](https://github.com/Dadarkp3/pokedex/wiki/Type-vs-Interface)
 ### [Plop.js](https://github.com/Dadarkp3/pokedex/wiki/Plop.js)
+### [FAQ](https://github.com/Dadarkp3/pokedex/wiki/FAQ-%E2%80%90-Code-Edition)
