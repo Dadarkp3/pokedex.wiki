@@ -6,4 +6,4 @@ Learn more about the technologies, why we use them, and the project's requiremen
 ***
 
 ## List of Pages
-* [Project's Requiriments](https://github.com/Dadarkp3/pokedex/wiki/Project-Requirements)
+### [Project's Requiriments](https://github.com/Dadarkp3/pokedex/wiki/Project-Requirements)
