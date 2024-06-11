@@ -1,4 +1,4 @@
-# Application Requirements
+# Project Requirements
 
 
 ## Functional Requirements
