@@ -13,21 +13,24 @@
 * The input field must be controlled to handle user interactions correctly.
 
 ### 3. Display States
-#### Loading State
-Provide user feedback during the search (e.g., a loading indicator).
+#### 3.1 Loading State
+_**Provide user feedback during the search (e.g., a loading indicator).**_
 
 <img src="https://github.com/Dadarkp3/pokedex/assets/11527425/4f047639-2c23-42d7-afdd-afe079c6f689" alt="loading_state" width="200px"/>
 
-#### 3.1 Initial/Empty State
-Display a message indicating the user can search when the application starts or when no Pokémon are displayed.
+#### 3.2 Initial/Empty State
+**_Display a message indicating the user can search when the application starts or when no Pokémon are displayed._**
+
 <img src="https://github.com/Dadarkp3/pokedex/assets/11527425/cf46d307-f49d-4508-be72-e12eb8195b8c" alt="initial_state" width="200px"/>
 
-#### 3.2 Not Found State
-Display a message indicating no results were found if the search returns no data.
+#### 3.3 Not Found State
+**_Display a message indicating no results were found if the search returns no data._**
+
 <img src="https://github.com/Dadarkp3/pokedex/assets/11527425/3ae8f255-9ce1-4b55-9e47-a64591a20001" alt="not_found_state" width="200px"/>
 
-#### 3.3 Found State
-Display the Pokémon if found.
+#### 3.4 Found State
+**_Display the Pokémon if found._**
+
 <img src="https://github.com/Dadarkp3/pokedex/assets/11527425/c38e302b-874f-48fc-be15-b20d8eea8ca8" alt="found_state" width="200px"/>
 
 ### 4. Backend for Frontend (BFF) Communication
