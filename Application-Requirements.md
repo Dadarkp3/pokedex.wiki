@@ -1,8 +1,7 @@
 # Application Requirements
-***
+
 
 ## Functional Requirements
-***
 
 ### Search Functionality:
 * Users must be able to search for Pokémon by name.
@@ -23,7 +22,7 @@
 * The BFF must cache results to ensure service stability, even if the PokeAPI is unstable or down, and to conserve resources.
 
 ## Non-Functional Requirements
-***
+
 
 ### Technology Stack:
 * The frontend application must be written in React.
