@@ -8,9 +8,9 @@
   const [oldQuery, setOldQuery] = useState<string | null>(null);
 
   const fetchPokemon = useCallback(async () => {
-    if (!query || oldQuery == query) return;
+    if (!query || oldQuery == query) return;`
 
-    setLoading(true);
+   `setLoading(true);
     setError(false);
     setOldQuery(query);
     try {
