@@ -19,4 +19,8 @@ In the code of our [**useSearchPokemon**](https://github.com/Dadarkp3/pokedex/bl
 - By memoizing fetchPokemon with useCallback, its reference remains stable, preventing unintended re-executions of the useEffect hook.
 
 ### Conclusion
-using useCallback in this case ensures that the fetchPokemon function remains memoized with stable references, preventing unnecessary re-renders, optimizing performance, and avoiding potential infinite loops in the useEffect hook.
+Using useCallback in this case ensures that the fetchPokemon function remains memoized with stable references, preventing unnecessary re-renders, optimizing performance, and avoiding potential infinite loops in the useEffect hook.
+
+***
+
+## Why use Next.js Route API
