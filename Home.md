@@ -1,5 +1,7 @@
 # Welcome to the Pokedex Arvo Application Wiki
+
 Learn more about the technologies, why we use them, and the project's requirements!
+![desktop_view](https://github.com/Dadarkp3/pokedex/assets/11527425/ba95fb2a-3644-491e-902a-8ad39310493b)
 
 ***
 
