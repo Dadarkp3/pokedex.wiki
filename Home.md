@@ -9,7 +9,7 @@ Learn more about the technologies, why we use them, and the project's requiremen
 ### [Project's Requiriments](https://github.com/Dadarkp3/pokedex/wiki/Project-Requirements)
 ### [Next.js](https://github.com/Dadarkp3/pokedex/wiki/Next.js)
 ### [Typescript](https://github.com/Dadarkp3/pokedex/wiki/Typescript.js)
-### [SASS](https://github.com/Dadarkp3/pokedex/wiki/Project-Requirements)
+### [SASS](https://github.com/Dadarkp3/pokedex/wiki/SASS)
 ### [In Memory Caching](https://github.com/Dadarkp3/pokedex/wiki/Project-Requirements)
 ### [Hooks](https://github.com/Dadarkp3/pokedex/wiki/Project-Requirements)
 ### [Type Models](https://github.com/Dadarkp3/pokedex/wiki/Project-Requirements)
