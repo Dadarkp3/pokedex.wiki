@@ -1,1 +1,0 @@
-# Pokedex Client BFF wiki.
