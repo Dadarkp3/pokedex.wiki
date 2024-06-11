@@ -1,4 +1,6 @@
 ## Next.js: A Comprehensive Solution for Dynamic Web Applications
+![image](https://github.com/Dadarkp3/pokedex/assets/11527425/e32cfbc8-b52d-4cd6-81b2-1eeb64172b71)
+
 [Next.js](https://nextjs.org/) is a powerful framework **built on top of React**, tailored specifically for server-rendered React applications. It seamlessly combines server-side rendering (SSR), static site generation (SSG), and client-side rendering (CSR) into a single framework, providing developers with the best of both worlds.
 
 ## Why Next.js Over Plain React?
